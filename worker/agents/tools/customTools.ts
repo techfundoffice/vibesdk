@@ -2,6 +2,7 @@ import type { ToolDefinition } from './types';
 import { StructuredLogger } from '../../logger';
 import { toolWebSearchDefinition } from './toolkit/web-search';
 import { toolFeedbackDefinition } from './toolkit/feedback';
+import { toolComposioDefinition } from './toolkit/composio';
 import { createQueueRequestTool } from './toolkit/queue-request';
 import { createGetLogsTool } from './toolkit/get-logs';
 import { createDeployPreviewTool } from './toolkit/deploy-preview';
@@ -28,6 +29,7 @@ export function buildTools(
     return [
         toolWebSearchDefinition,
         toolFeedbackDefinition,
+        toolComposioDefinition,
         createQueueRequestTool(agent, logger),
         createGetLogsTool(agent, logger),
         createDeployPreviewTool(agent, logger),
