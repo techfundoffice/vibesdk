@@ -9,8 +9,13 @@
 #ANTHROPIC_API_KEY=""
 #OPENAI_API_KEY=""
 GOOGLE_AI_STUDIO_API_KEY=""
-#OPENROUTER_API_KEY="default" 
-#GROQ_API_KEY="default" 
+#OPENROUTER_API_KEY="default"
+#GROQ_API_KEY="default"
+
+# Composio (https://composio.dev) - 1000+ third-party tool integrations
+# Get a key at https://app.composio.dev or via `composio login --no-wait`
+#COMPOSIO_API_KEY=""
+#COMPOSIO_BASE_URL="" # Optional, defaults to Composio's hosted API
  
 # Stuff for Oauths:
 #GOOGLE_CLIENT_SECRET=""
